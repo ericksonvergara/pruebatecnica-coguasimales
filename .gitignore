@@ -1,0 +1,14 @@
+# Python __pycache__ and compiled files
+**/__pycache__/
+**/*.py[cod]
+*.sqlite3
+
+# Django secret environment
+*.env
+.env
+
+# Django static files
+**/static/
+
+# Django venv
+**/venv/
